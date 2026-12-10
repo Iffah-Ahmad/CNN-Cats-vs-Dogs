@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+data/
+logs/
+*.keras
+*.h5
+.env
+.DS_Store
+Thumbs.db
